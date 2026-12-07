@@ -1,7 +1,7 @@
 import { defineConfig } from "astro/config";
 import fs from "fs";
+import { unified } from "@astrojs/markdown-remark";
 import mdx from "@astrojs/mdx";
-import tailwind from "@astrojs/tailwind";
 import sitemap from "@astrojs/sitemap";
 import rehypeExternalLinks from "rehype-external-links";
 import rehypeUnwrapImages from "rehype-unwrap-images";
@@ -14,32 +14,28 @@ import { expressiveCodeOptions } from "./src/site.config";
 export default defineConfig({
 	site: "https://h11r.at/",
 	markdown: {
-		remarkPlugins: [remarkReadingTime],
-		rehypePlugins: [
-			rehypeUnwrapImages,
-			[
-				rehypeExternalLinks,
-				{
-					target: "_blank",
-					rel: ["nofollow, noopener, noreferrer"],
-				},
+		// Astro 7 defaults to the Sätteri processor; `unified()` keeps the
+		// remark/rehype pipeline (and thus these plugins) in place.
+		processor: unified({
+			remarkPlugins: [remarkReadingTime],
+			rehypePlugins: [
+				rehypeUnwrapImages,
+				[
+					rehypeExternalLinks,
+					{
+						target: "_blank",
+						rel: ["nofollow, noopener, noreferrer"],
+					},
+				],
 			],
-		],
-		remarkRehype: {
-			footnoteLabelProperties: {
-				className: [""],
+			remarkRehype: {
+				footnoteLabelProperties: {
+					className: [""],
+				},
 			},
-		},
-	},
-	integrations: [
-		expressiveCode(expressiveCodeOptions),
-		icon(),
-		tailwind({
-			applyBaseStyles: false,
 		}),
-		sitemap(),
-		mdx(),
-	],
+	},
+	integrations: [expressiveCode(expressiveCodeOptions), icon(), sitemap(), mdx()],
 	// https://docs.astro.build/en/guides/prefetch/
 	prefetch: true,
 	vite: {

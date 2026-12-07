@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import { render } from "astro:content";
 
 import BlogHero from "@/components/blog/Hero.astro";
 import TOC from "@/components/blog/TOC.astro";
@@ -15,9 +16,9 @@ interface Props {
 const { post } = Astro.props;
 const {
 	data: { description, ogImage, publishDate, title, updatedDate },
-	slug,
+	id,
 } = post;
-const socialImage = ogImage ?? `/og-image/${slug}.png`;
+const socialImage = ogImage ?? `/og-image/${id}.png`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
 const articleDate = publishDate.toISOString();
 const modifiedDate = updatedDate?.toISOString();
@@ -41,7 +42,7 @@ const structuredData = {
 	mainEntityOfPage: canonicalURL,
 	keywords: post.data.tags.join(", "),
 };
-const { headings } = await post.render();
+const { headings } = await render(post);
 ---
 
 {
