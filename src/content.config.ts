@@ -1,4 +1,6 @@
-import { z, defineCollection } from "astro:content";
+import { defineCollection } from "astro:content";
+import { z } from "astro/zod";
+import { glob } from "astro/loaders";
 
 function removeDupsAndLowerCase(array: string[]) {
 	if (!array.length) return array;
@@ -8,7 +10,13 @@ function removeDupsAndLowerCase(array: string[]) {
 }
 
 const post = defineCollection({
-	type: "content",
+	loader: glob({
+		pattern: "**/*.{md,mdx}",
+		base: "./src/content/post",
+		// Keep the URL shape the site had with legacy collections: drop the file
+		// extension and a trailing "/index", so `aiphorism/index.md` -> "aiphorism".
+		generateId: ({ entry }) => entry.replace(/\.(md|mdx)$/, "").replace(/\/index$/, ""),
+	}),
 	schema: ({ image }) =>
 		z.object({
 			title: z.string().max(60),
