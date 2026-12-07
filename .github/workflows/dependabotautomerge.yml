@@ -6,6 +6,7 @@ name: Dependabot auto-merge
 # bump is only queued once `astro check` and `astro build` passed for that head
 # commit. Major bumps are skipped on purpose: they need a human look, as shown
 # by the Astro-locked `@astrojs/sitemap` and `remark-unwrap-images` majors.
+# 0.x minor bumps count as breaking (0.35 -> 0.44 broke the expressive-code build).
 #
 # Note: with no required status checks on `main`, GitHub merges as soon as the
 # PR is mergeable. Mark "Check for build and type issues" as a required check in
@@ -50,10 +51,16 @@ jobs:
               core.info(`Skipping #${number}: not an open dependabot PR.`);
               return;
             }
-            const versions = /from v?(\d+)\.\d+\.\d+ to v?(\d+)\./i.exec(pr.title);
-            if (versions && versions[2] !== versions[1]) {
-              core.info(`Skipping #${number}: major bump needs manual review (${pr.title}).`);
-              return;
+            // Depends on both numbers: a 0.x minor is breaking too (0.35 -> 0.44).
+            const versions = /from v?(\d+)\.(\d+)\.\d+ to v?(\d+)\.(\d+)\./i.exec(pr.title);
+            if (versions) {
+              const [, fromMajor, fromMinor, toMajor, toMinor] = versions;
+              const breaking =
+                toMajor !== fromMajor || (fromMajor === '0' && toMinor !== fromMinor);
+              if (breaking) {
+                core.info(`Skipping #${number}: breaking bump needs manual review (${pr.title}).`);
+                return;
+              }
             }
             core.setOutput('number', String(number));
 
