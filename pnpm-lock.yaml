@@ -53,8 +53,8 @@ devDependencies:
     specifier: ^1.2.3
     version: 1.2.3
   '@iconify-json/ri':
-    specifier: ^1.1.20
-    version: 1.1.20
+    specifier: ^1.2.10
+    version: 1.2.10
   '@pagefind/default-ui':
     specifier: ^1.1.0
     version: 1.1.0
@@ -826,8 +826,8 @@ packages:
       '@iconify/types': 2.0.0
     dev: true
 
-  /@iconify-json/ri@1.1.20:
-    resolution: {integrity: sha512-yScIGjLFBCJKWKskQTWRjNI2Awoq+VRDkRxEsCQvSfdz41n+xkRtFG2K6J1OVI90ClRHfjFC8VJ2+WzxxyFjTQ==}
+  /@iconify-json/ri@1.2.10:
+    resolution: {integrity: sha512-WWMhoncVVM+Xmu9T5fgu2lhYRrKTEWhKk3Com0KiM111EeEsRLiASjpsFKnC/SrB6covhUp95r2mH8tGxhgd5Q==}
     dependencies:
       '@iconify/types': 2.0.0
     dev: true
