@@ -50,7 +50,7 @@
 		"eslint-plugin-regexp": "^2.10.0",
 		"mdast-util-to-string": "^4.0.0",
 		"pagefind": "^1.6.0",
-		"postcss": "^8.5.28",
+		"postcss": "^8.5.35",
 		"postcss-html": "^1.8.1",
 		"postcss-import": "^17.0.1",
 		"prettier": "^3.10.2",
