@@ -48,7 +48,7 @@ dependencies:
 devDependencies:
   '@astrojs/check':
     specifier: ^0.9.12
-    version: 0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.10.2)(typescript@5.9.3)
+    version: 0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.10.3)(typescript@5.9.3)
   '@iconify-json/mdi':
     specifier: ^1.2.3
     version: 1.2.3
@@ -125,14 +125,14 @@ devDependencies:
     specifier: ^17.0.1
     version: 17.0.1(postcss@8.5.28)
   prettier:
-    specifier: ^3.10.2
-    version: 3.10.2
+    specifier: ^3.10.3
+    version: 3.10.3
   prettier-plugin-astro:
     specifier: 0.14.1
     version: 0.14.1
   prettier-plugin-tailwindcss:
     specifier: ^0.6.1
-    version: 0.6.1(prettier-plugin-astro@0.14.1)(prettier@3.10.2)
+    version: 0.6.1(prettier-plugin-astro@0.14.1)(prettier@3.10.3)
   reading-time:
     specifier: ^1.5.0
     version: 1.5.0
@@ -171,13 +171,13 @@ packages:
       '@napi-rs/wasm-runtime': 1.2.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
     dev: true
 
-  /@astrojs/check@0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.10.2)(typescript@5.9.3):
+  /@astrojs/check@0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.10.3)(typescript@5.9.3):
     resolution: {integrity: sha512-hazpqxIfZWj2VhyPyR0pOEQ/IhFDM/2nIApL96zMXABdD8NrUKYDmhxTy7h+drTDl9MQG/Sd1ET/4amadVJUUA==}
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0 || ^6.0.0
     dependencies:
-      '@astrojs/language-server': 2.17.3(prettier-plugin-astro@0.14.1)(prettier@3.10.2)(typescript@5.9.3)
+      '@astrojs/language-server': 2.17.3(prettier-plugin-astro@0.14.1)(prettier@3.10.3)(typescript@5.9.3)
       chokidar: 5.0.0
       kleur: 4.1.5
       typescript: 5.9.3
@@ -337,7 +337,7 @@ packages:
       yaml: 2.9.1
     dev: false
 
-  /@astrojs/language-server@2.17.3(prettier-plugin-astro@0.14.1)(prettier@3.10.2)(typescript@5.9.3):
+  /@astrojs/language-server@2.17.3(prettier-plugin-astro@0.14.1)(prettier@3.10.3)(typescript@5.9.3):
     resolution: {integrity: sha512-QIAFu1e/4quJMTPdmBOm+ZPXc5NDGZE4/YQjgR3EgjhGLl/tdidaWJDr5WmO2lesVc+BW1qN/xNBURmuePDG2A==}
     hasBin: true
     peerDependencies:
@@ -356,13 +356,13 @@ packages:
       '@volar/language-server': 2.4.33(typescript@5.9.3)
       '@volar/language-service': 2.4.33(typescript@5.9.3)
       muggle-string: 0.4.1
-      prettier: 3.10.2
+      prettier: 3.10.3
       prettier-plugin-astro: 0.14.1
       tinyglobby: 0.2.17
       volar-service-css: 0.0.71(@volar/language-service@2.4.33)
       volar-service-emmet: 0.0.71(@volar/language-service@2.4.33)
       volar-service-html: 0.0.71(@volar/language-service@2.4.33)
-      volar-service-prettier: 0.0.71(@volar/language-service@2.4.33)(prettier@3.10.2)
+      volar-service-prettier: 0.0.71(@volar/language-service@2.4.33)(prettier@3.10.3)
       volar-service-typescript: 0.0.71(@volar/language-service@2.4.33)
       volar-service-typescript-twoslash-queries: 0.0.71(@volar/language-service@2.4.33)
       volar-service-yaml: 0.0.71(@volar/language-service@2.4.33)
@@ -6385,11 +6385,11 @@ packages:
     engines: {node: ^14.15.0 || >=16.0.0}
     dependencies:
       '@astrojs/compiler': 2.10.1
-      prettier: 3.10.2
+      prettier: 3.10.3
       sass-formatter: 0.7.9
     dev: true
 
-  /prettier-plugin-tailwindcss@0.6.1(prettier-plugin-astro@0.14.1)(prettier@3.10.2):
+  /prettier-plugin-tailwindcss@0.6.1(prettier-plugin-astro@0.14.1)(prettier@3.10.3):
     resolution: {integrity: sha512-AnbeYZu0WGj+QgKciUgdMnRxrqcxltleZPgdwfA5104BHM3siBLONN/HLW1yS2HvzSNkzpQ/JAj+LN0jcJO+0w==}
     engines: {node: '>=14.21.3'}
     peerDependencies:
@@ -6441,12 +6441,12 @@ packages:
       prettier-plugin-svelte:
         optional: true
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
       prettier-plugin-astro: 0.14.1
     dev: true
 
-  /prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  /prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
@@ -7950,7 +7950,7 @@ packages:
       vscode-uri: 3.2.0
     dev: true
 
-  /volar-service-prettier@0.0.71(@volar/language-service@2.4.33)(prettier@3.10.2):
+  /volar-service-prettier@0.0.71(@volar/language-service@2.4.33)(prettier@3.10.3):
     resolution: {integrity: sha512-Rz7JVH3qD108UCdmIEiZvOBNljMt2nLFdbN8AXcDfn7xD9F5I2aCIsDVqBbXw21PsnxG0b7MfwtNF+zPS/NKUg==}
     peerDependencies:
       '@volar/language-service': ~2.4.0
@@ -7962,7 +7962,7 @@ packages:
         optional: true
     dependencies:
       '@volar/language-service': 2.4.33(typescript@5.9.3)
-      prettier: 3.10.2
+      prettier: 3.10.3
       vscode-uri: 3.2.0
     dev: true
 
@@ -8162,7 +8162,7 @@ packages:
       ajv: 8.20.0
       ajv-draft-04: 1.0.0(ajv@8.20.0)
       ajv-i18n: 4.2.0(ajv@8.20.0)
-      prettier: 3.10.2
+      prettier: 3.10.3
       request-light: 0.5.8
       vscode-json-languageservice: 4.1.8
       vscode-languageserver: 9.0.1
