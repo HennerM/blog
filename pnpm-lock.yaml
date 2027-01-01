@@ -56,8 +56,8 @@ devDependencies:
     specifier: ^1.2.10
     version: 1.2.10
   '@pagefind/default-ui':
-    specifier: ^1.1.0
-    version: 1.1.0
+    specifier: ^1.6.0
+    version: 1.6.0
   '@resvg/resvg-js':
     specifier: ^2.6.2
     version: 2.6.2
@@ -1496,8 +1496,8 @@ packages:
     dev: true
     optional: true
 
-  /@pagefind/default-ui@1.1.0:
-    resolution: {integrity: sha512-+XiAJAK++C64nQcD7s3Prdmd5S92lT05fwjOxm0L1jj80jbL+tmvcqkkFnPpoqhnicIPgcAX/Y5W0HRZnBt35w==}
+  /@pagefind/default-ui@1.6.0:
+    resolution: {integrity: sha512-Wj93IzlLnaYYrMpOYrsqUerzA7+Vrs5Ri1U78hBh3zuKHNVkcjApNo5DUM99MzAam6f437VGG64jDenAObIt+w==}
     dev: true
 
   /@pagefind/freebsd-x64@1.6.0:
